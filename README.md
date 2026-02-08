@@ -1,3 +1,7 @@
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Playwrite+New+Zealand+Basic&weight=900&size=75&duration=3000&pause=10000&center=true&vCenter=true&width=750&height=150&lines=Karan+Roshan)](https://git.io/typing-svg)
+
+
+
 # 💫 About Me:
 I am a Full-Stack Web Developer, UI/UX Designer, and Shopify Developer.<br>Currently working as Campus Mantri at GFG – GDGU<br>Former Tech Research Intern @To-Let Globe<br>Always hungry to learn new technologies and explore emerging tools and frameworks<br>Actively invests time in continuous learning, experimentation, and skill expansion<br>Growth-driven mindset with a strong focus on innovation, problem-solving, and leadership skills
 
